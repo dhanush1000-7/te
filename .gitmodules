@@ -1,0 +1,8 @@
+[submodule "sub-module-1"]
+	path = sub-module-1
+	url = git@github.com:dhanush1000-7/sub-branch.git
+	branch = main
+[submodule "sub-module-2"]
+	path = sub-module-2
+	url = git@github.com:dhanush1000-7/sub-branch-2.git
+	branch = main
